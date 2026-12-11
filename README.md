@@ -125,10 +125,10 @@ The database comes pre-seeded with accounts for all roles:
 
 | Role | Username | Password | Full Name | Access Privileges |
 | :--- | :--- | :--- | :--- | :--- |
-| **Admin** | `admin` | `admin123` | Dr. Faraz Ahmed (Lead) | Complete System Access, User Management, Audit Logs |
+| **Admin** | `admin` | `admin123` | Mahrukh (Lead) | Complete System Access, User Management, Audit Logs |
 | **Pharmacist** | `adeena` | `staff123` | Adeena Amjad | POS Billing, Purchases, Medicine CRUD, Returns, Reports |
 | **Pharmacist** | `hadin` | `staff123` | Hadin Tariq | POS Billing, Purchases, Medicine CRUD, Returns, Reports |
-| **Staff / Cashier** | `mahruk` | `staff123` | Mahruk Khan | POS Billing, Customer Lookup, Catalog Browsing |
+| **Staff / Cashier** | `Faraz` | `staff123` | Faraz | POS Billing, Customer Lookup, Catalog Browsing |
 | **Staff / Cashier** | `abdulmoiz` | `staff123` | Abdul Moiz | POS Billing, Customer Lookup, Catalog Browsing |
 | **Staff / Cashier** | `talha` | `staff123` | Talha Siddiqui | POS Billing, Customer Lookup, Catalog Browsing |
 
