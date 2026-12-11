@@ -13,12 +13,12 @@
 
 | Roll No. | Student Name | Assigned Role |
 | :--- | :--- | :--- |
-| **25F-DS-019** | **Faraz** (Project Lead) | Full-Stack Architecture, Database Design & Stored Procedures |
+| **25F-DS-035** | **Mahrukh** (project lead) | Full-Stack Architecture, Database Design & Stored Procedures |
 | **25F-DS-028** | **Adeena Amjad** | Frontend POS, UI/UX Components & Testing |
-| **25F-DS-033** | **Hadin Tariq** | SQL Views, Triggers & Backend Routing |
-| **25F-DS-035** | **Mahruk Khan** | Reporting Queries, Documentation & Data Seeding |
+| **25F-DS-033** | **Hadin aslam** | SQL Views, Triggers & Backend Routing |
+| **25F-DS-019** | **Faraz** | Reporting Queries, Documentation & Data Seeding |
 | **25F-DS-038** | **Abdul Moiz** | Supplier & Procurement Module |
-| **25F-DS-039** | **Talha Siddiqui** | Customer Loyalty & Returns Module |
+| **25F-DS-039** | **Talha** | Customer Loyalty & Returns Module |
 
 ---
 
