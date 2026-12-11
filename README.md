@@ -13,12 +13,12 @@
 
 | Roll No. | Student Name | Assigned Role |
 | :--- | :--- | :--- |
-| **25F-DS-035** | **Mahrukh** (project lead) | Full-Stack Architecture, Database Design & Stored Procedures |
+| **25F-DS-019** | **Faraz** (Project Lead) | Full-Stack Architecture, Database Design & Stored Procedures |
 | **25F-DS-028** | **Adeena Amjad** | Frontend POS, UI/UX Components & Testing |
-| **25F-DS-033** | **Hadin aslam** | SQL Views, Triggers & Backend Routing |
-| **25F-DS-019** | **Faraz** | Reporting Queries, Documentation & Data Seeding |
+| **25F-DS-033** | **Hadin Tariq** | SQL Views, Triggers & Backend Routing |
+| **25F-DS-035** | **Mahruk Khan** | Reporting Queries, Documentation & Data Seeding |
 | **25F-DS-038** | **Abdul Moiz** | Supplier & Procurement Module |
-| **25F-DS-039** | **Talha** | Customer Loyalty & Returns Module |
+| **25F-DS-039** | **Talha Siddiqui** | Customer Loyalty & Returns Module |
 
 ---
 
@@ -125,10 +125,10 @@ The database comes pre-seeded with accounts for all roles:
 
 | Role | Username | Password | Full Name | Access Privileges |
 | :--- | :--- | :--- | :--- | :--- |
-| **Admin** | `admin` | `admin123` | Mahrukh (Lead) | Complete System Access, User Management, Audit Logs |
+| **Admin** | `admin` | `admin123` | Dr. Faraz Ahmed (Lead) | Complete System Access, User Management, Audit Logs |
 | **Pharmacist** | `adeena` | `staff123` | Adeena Amjad | POS Billing, Purchases, Medicine CRUD, Returns, Reports |
 | **Pharmacist** | `hadin` | `staff123` | Hadin Tariq | POS Billing, Purchases, Medicine CRUD, Returns, Reports |
-| **Staff / Cashier** | `Faraz` | `staff123` | Faraz | POS Billing, Customer Lookup, Catalog Browsing |
+| **Staff / Cashier** | `mahruk` | `staff123` | Mahruk Khan | POS Billing, Customer Lookup, Catalog Browsing |
 | **Staff / Cashier** | `abdulmoiz` | `staff123` | Abdul Moiz | POS Billing, Customer Lookup, Catalog Browsing |
 | **Staff / Cashier** | `talha` | `staff123` | Talha Siddiqui | POS Billing, Customer Lookup, Catalog Browsing |
 
